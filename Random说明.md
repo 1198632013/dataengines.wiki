@@ -55,7 +55,7 @@ Random遇到换行才会打印数据，很多新用户在这里产生疑惑。
 
 ```c
 /*
-  For test VOFA+
+  for test VOFA+
   by Enzo
 */
 
@@ -67,7 +67,7 @@ void setup() {
   }
 }
 
-int thisByte = 0;
+float thisByte = 0.0f;
 
 void loop() {
 
@@ -83,9 +83,10 @@ void loop() {
   Serial.print(sin(thisByte));
   Serial.print("\r\n");
   
-  delay(100);
-  if (thisByte++ == 360) {    // you could also use if (thisByte == '~') {
-    thisByte = 0;
+  delay(50);
+  thisByte += 0.1f;
+  if (thisByte == 360.0f) {    // you could also use if (thisByte == '~') {
+    thisByte = 0.0f;
   }
 }
 ```
